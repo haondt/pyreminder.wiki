@@ -1,6 +1,6 @@
 Checks are executed at regular periods. If the source in the check is triggered, it executes the rest of the workflow.
 
-```
+```yaml
 checks:
   - console:
       source:
