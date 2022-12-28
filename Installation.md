@@ -1,4 +1,4 @@
-The recommended way to run pyreminder is with docker compose. pyreminder requires a directory at `/data` for state storage and a configuration file mounted at `/config/pyreminder.yml`. pyreminder is available on docker hub at [`haumea/pyreminder`](https://hub.docker.com/repository/docker/haumea/pyreminder/general)
+The recommended way to run pyreminder is with docker compose. pyreminder requires a directory at `/data` for state storage and a configuration file mounted at `/config/pyreminder.yml`. pyreminder is available on docker hub at [`haumea/pyreminder`](https://hub.docker.com/r/haumea/pyreminder/)
 
 ## Example configuration
 Here is an example that will print the current time (in utc) to the console every 30 seconds
