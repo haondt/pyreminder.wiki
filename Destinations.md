@@ -22,6 +22,9 @@ checks:
       destinations:
         - type: discord
           webhookURL: ${PYREMINDER_DISCORD_WEBHOOK_URL}
+          color: 1ABC9C
           template: "Hello Discord!"
       period: 30s
 ```
+
+Discord will send the rendered template as an embed in a discord message. Optionally, a color for the embed can be supplied.
