@@ -1,2 +1,3 @@
 * **[Installation](./Installation)**
-* **[Configuration](https://github.com/haondt/pyreminder/wiki/Configuration)**
+* **[Configuration](./Configuration)**
+  * [Environment Variables](./Environment-Variables)
