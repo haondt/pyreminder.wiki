@@ -68,19 +68,4 @@ This was rendered by console_check version 1.2.3
 
 ## Sources and Enrichments
 
-The source will also make some variables available. If a source is added as an enrichment, it will make its variables available without affecting the result of the check. Check the sources page to see what variables are made available for each source.
-
-### `datetime`
-- `datetime__date_short`: date in the format 2000/04/20
-- `datetime__date_long`: date in the format April 4, 2000
-- `datetime__date_full`: date in the format Tuesday, April 4, 2000
-- `datetime__time_short`: time in the format 4:00 PM
-- `datetime__time_long`: time in the format 4:00:00 PM
-- `datetime__time_posix`: time in the format of a posix timestamp
-- 'datetime__formatted': if `datetime` source is provided a value for `format`, it will render the datetime according to that format.
-
-
-
-### Github
-- `github__tag
-
+The source will also make some variables available. If a source is added as an enrichment, it will make its variables available without affecting the result of the check. See [Sources](./Sources)
