@@ -45,8 +45,49 @@ checks:
   - `datetime__time_posix`: time in the format of a posix timestamp
   - `datetime__formatted`: datetime rendered in format specified by `format`
 
+## Github
+```yaml
+checks:
+  - github:
+      source:
+        type: github
+        owner: haondt
+        repo: pyreminder
+      destinations:
+        - type: console
+          template: "Version ${github__tag} of pyreminder was released ${github__published_at}!"
+      period: 1d
+```
+- config:
+  - `owner`: owner of github repo to watch
+  - `repo`: name of github repo to watch
+- fires: when a new release it published
+- variables:
+  - `github__tag`: the tag of the new release
+  - `github__published_at`: how long ago the release was published
+  - `github__body`: the body of the release message
+  - `github__url`: the url of the release page
 
-
-### Github
-- `github__tag
-
+## Docker Hub
+```yaml
+checks:
+  - dockerhub:
+      source:
+        type: docker-hub
+        namespace: haumea
+        repository: pyreminder
+        tag: latest
+      destinations:
+        - type: console
+          template: "New version of ${docker_hub__image} pushed ${docker_hub__last_updated}."
+      period: 1d
+```
+- config:
+  - `namespace`: namespace of image to watch
+  - `repository`: repository of image to watch
+  - `tag`: tag of image to watch
+- fires: when a new image is pushed
+- variables:
+  - `docker_hub__last_updated`: how long ago the image was updated
+  - `docker_hub__image`: the name of the image
+  - `docker_hub__version`: the most recent numeric (x.y.z) image that was released at the same time as the watched image (probably the update version)
