@@ -68,6 +68,30 @@ checks:
   - `github__body`: the body of the release message
   - `github__url`: the url of the release page
 
+## Apt Repository
+```yaml
+checks:
+  - sonarr-apt:
+      source:
+        type: apt
+        url: https://apt.sonarr.tv/debian
+        component: main
+        dist: jessie
+        package: sonarr
+      destinations:
+        - type: console
+          template: "Version ${apt__version} of Sonarr is available."
+      period: 1d
+```
+- config:
+  - `url`: url of repository to watch
+  - `component`: component to watch
+  - `dist`: dist of package to watch
+  - `package`: package to watch
+- fires: when a version of the package is released
+- variables:
+  - `apt__version`: most recently pushed version of package
+
 ## Docker Hub
 ```yaml
 checks:
