@@ -5,6 +5,8 @@ checks:
   - console:
       source:
         type: reminder
+      enrichments:
+        - type: datetime
       destinations:
         - type: console
           template: "Hello, World!"
@@ -15,5 +17,5 @@ checks:
 ```
 
 `source`, `destination` and `period` are configured to establish how the check will proceed and are required. The following fields are optional
-- `meta`: see [Enrichments and Templates](./Enrichments-and-Templates)
+- `meta`, `enrichments`: see [Enrichments and Templates](./Enrichments-and-Templates)
 - `debug`: if set to true, the check will always fire
