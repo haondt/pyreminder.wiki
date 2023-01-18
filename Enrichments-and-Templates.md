@@ -68,4 +68,4 @@ This was rendered by console_check version 1.2.3
 
 ## Sources and Enrichments
 
-The source will also make some variables available. If a source is added as an enrichment, it will make its variables available without affecting the result of the check. See [Sources](./Sources)
+The source will also make some variables available to the template. If a source is added as an enrichment, it will make its variables available without affecting the result of the check. See [Sources](./Sources)
