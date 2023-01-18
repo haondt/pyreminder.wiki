@@ -33,5 +33,5 @@ checks:
 
 #### output
 ```
-timestamp: Here is your super secret link: https://google.com
+Here is your super secret link: https://google.com
 ```
