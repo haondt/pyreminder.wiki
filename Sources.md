@@ -29,7 +29,7 @@ checks:
           format: d M y
       destinations:
         - type: console
-          template: datetime
+          template: "${datetime__formatted}"
       period: 30s
 ```
 - config:
