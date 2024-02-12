@@ -16,6 +16,28 @@ checks:
 - fires: always
 - variables: none
 
+## Get Request
+```yaml
+checks:
+  - get-request:
+      source:
+        type: get-request
+        url: https://google.com/
+        parser: regex
+        parseKey: <[^>]+>
+      destinations:
+        - type: console
+          template: "The first tag has changed! It is now ${get_request__text}"
+      period: 1d
+```
+- config:
+  - `url`: url to send a `GET` request to
+  - `parser`: can be `json` or `regex`, specifies the method for parsing the response body
+  - `parseKey`: for `json`, this will be a json path (e.g. `foo.bar[2].baz`) to apply to the response body. For `regex`, this is just a regular expression to apply to the response body.
+- fires: when the value extracted by the `parseKey` changes
+- variables:
+  - `get_request__text`: the value extracted by the `parseKey`
+
 ## Datetime
 
 ```yaml
@@ -61,7 +83,7 @@ checks:
 - config:
   - `owner`: owner of github repo to watch
   - `repo`: name of github repo to watch
-- fires: when a new release it published
+- fires: when a new release is published
 - variables:
   - `github__tag`: the tag of the new release
   - `github__published_at`: how long ago the release was published
